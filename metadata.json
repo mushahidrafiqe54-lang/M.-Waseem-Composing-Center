@@ -1,0 +1,6 @@
+{
+  "name": "M. Waseem Composing Center",
+  "description": "Trusted digital composing, Urdu and English typing, printing, Union Council files, and agricultural licence documentation center at Kachehry Road, Liaquat Pur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
